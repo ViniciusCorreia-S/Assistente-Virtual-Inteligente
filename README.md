@@ -108,8 +108,6 @@ exibir(agente("Qual a coparticipação do SaúdeMais?", historico))
 exibir(agente("E a do VidaPlena?", historico))
 ```
 
-> **Importante:** o arquivo `base_conhecimento_clinicas.zip` não está incluído no repositório. Ele deve ser disponibilizado pelo usuário durante a execução no Colab. A estrutura esperada inclui a pasta `base_conhecimento` com subpastas para as áreas e documentos em PDF ou DOCX.
-
 ## Avaliação registrada
 
 O notebook contém uma avaliação da etapa de recuperação semântica com 16 perguntas e trechos de referência. Os resultados registrados foram:
@@ -122,20 +120,3 @@ O notebook contém uma avaliação da etapa de recuperação semântica com 16 p
 | MRR | 0,91 |
 
 Esses valores correspondem ao conjunto de perguntas de teste incluído no notebook e avaliam a recuperação dos trechos relevantes. Não representam uma garantia de desempenho para qualquer base documental ou cenário de uso.
-
-## Escopo e limitações
-
-- Este repositório contém um protótipo acadêmico executado por meio de notebook no Google Colab.
-- Na versão atual publicada, a interação ocorre pelas funções do notebook; não há uma interface web nem uma API HTTP disponibilizada.
-- As respostas dependem da qualidade, atualização e organização dos documentos fornecidos na base de conhecimento.
-- O assistente é voltado à consulta de procedimentos e políticas internas. Ele não substitui profissionais responsáveis e não deve ser utilizado para diagnóstico ou orientação clínica individual.
-- Antes de utilizar documentos em um ambiente real, é necessário revisar as regras de privacidade, a qualidade documental e os procedimentos de governança da organização.
-
-## Estrutura do repositório
-
-```text
-Assistente-Virtual-Inteligente/
-└── Assistente_Notebook_Jupyter.ipynb
-```
-
-A base de conhecimento é fornecida separadamente durante a execução do notebook.
